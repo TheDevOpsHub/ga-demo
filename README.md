@@ -1,5 +1,5 @@
 # ga-demo
-Google Analytics demo: https://ga-demo.thedevopshub.org/
+Google Analytics demo
 
 ## Prerequisites
 - A registered domain (GoDaddy, Cloudflare): https://www.godaddy.com/
